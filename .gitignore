@@ -1,0 +1,10 @@
+# Compiled Java class files
+*.class
+
+# Runtime data file (generated when the program runs)
+src/students.csv
+
+# OS/editor files
+.DS_Store
+.vscode/
+*.iml
